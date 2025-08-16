@@ -43,6 +43,11 @@ namespace Du_An_1
             }
 
             cbHang.SelectedIndex = 0;
+            dgvThongKe.SelectionMode = DataGridViewSelectionMode.FullRowSelect; // Chọn cả dòng
+            dgvThongKe.ReadOnly = true;    // Không cho sửa nội dung
+            dgvThongKe.AllowUserToDeleteRows = false;  // Không cho xóa dòng
+            dgvThongKe.MultiSelect = false;    // Chỉ chọn 1 dòng tại 1 thời điểm
+            cbHang.DropDownStyle = ComboBoxStyle.DropDownList; // không cho sửa
         }
 
         private void btnThongKe_Click(object sender, EventArgs e)
